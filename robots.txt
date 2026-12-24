@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://simplymanas.github.io/simplymanas/sitemap.xml
